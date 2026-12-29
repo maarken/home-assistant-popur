@@ -40,7 +40,7 @@ Since Popur does not provide a local API, this integration communicates with the
 
 1.  Open **HACS** in Home Assistant.
 2.  Go to **Integrations** > click the **3 dots** (top right) > **Custom repositories**.
-3.  Paste the URL of this repository: `https://github.com/gingerAUT1988/home-assistant-popur-x5`
+3.  Paste the URL of this repository: `https://github.com/maarken/home-assistant-popur`
 4.  Select Category: **Integration**.
 5.  Click **Add**, then click **Download**.
 6.  **Restart Home Assistant**.
